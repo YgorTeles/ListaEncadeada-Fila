@@ -1,0 +1,21 @@
+# Compilados
+*.exe
+*.o
+*.obj
+*.dll
+*.out
+
+# Arquivos temporários
+*.log
+*.tmp
+
+# Configurações de IDE
+*.dev
+*.layout
+*.cbp
+*.depend
+*.workspace
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
